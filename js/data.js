@@ -177,7 +177,7 @@
         ]
       },
       challenge: { es: '[RELLENAR]', en: '[RELLENAR]' },
-      demo: null,    // si publicas la web (GitHub Pages), pon aquí su URL
+      demo: 'https://miguelesmi18.github.io/Web-Football-Manager/',   // la web publicada en GitHub Pages
       img: true
     }
   ];

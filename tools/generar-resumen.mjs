@@ -32,7 +32,7 @@ const TXT = {
     seek: 'Busco prácticas de desarrollo en horario de mañana (hasta 4 h/día, de lunes a viernes) con incorporación inmediata.',
     who: 'Quién soy y qué busco', projects: 'Proyectos', skills: 'Habilidades', exp: 'Experiencia y formación', contact: 'Contacto',
     type: 'Tipo', status: 'Estado', team: 'Equipo', year: 'Año', tech: 'Tecnologías', did: 'Qué hice', challenge: 'Reto técnico',
-    code: 'Código', github: 'GitHub', demo: 'Demo', work: 'Trabajo', study: 'Formación', capstone: 'Proyecto intermodular',
+    code: 'Código', github: 'GitHub', demo: 'Web en vivo', work: 'Trabajo', study: 'Formación', capstone: 'Proyecto intermodular',
     soft: 'Habilidades sociales', langs: 'Idiomas', cv: 'CV en PDF', email: 'Email',
     private: 'Repositorio privado del equipo · código disponible bajo petición'
   },
@@ -41,7 +41,7 @@ const TXT = {
     seek: 'Looking for a software development internship in the mornings (up to 4 h/day, Monday to Friday), available immediately.',
     who: 'About me', projects: 'Projects', skills: 'Skills', exp: 'Experience and education', contact: 'Contact',
     type: 'Type', status: 'Status', team: 'Team', year: 'Year', tech: 'Tech stack', did: 'What I did', challenge: 'Technical challenge',
-    code: 'Code', github: 'GitHub', demo: 'Demo', work: 'Work', study: 'Education', capstone: 'Capstone project',
+    code: 'Code', github: 'GitHub', demo: 'Live site', work: 'Work', study: 'Education', capstone: 'Capstone project',
     soft: 'Soft skills', langs: 'Languages', cv: 'CV (PDF)', email: 'Email',
     private: 'Private team repository · code available on request'
   }
