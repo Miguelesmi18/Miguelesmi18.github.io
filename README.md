@@ -68,7 +68,7 @@ python3 -m http.server 8000
 1. Cambia los datos en **`js/data.js`** (cada texto tiene versión `es` y `en`).
 2. Ejecuta **`node tools/generar-resumen.mjs`** para actualizar el resumen (#resumen, sin JavaScript e impresión) que va dentro de `index.html`.
 3. Ejecuta **`node tools/comprobar-datos.mjs`**: avisa si el número de tests, la URL de LinkedIn o el email no coinciden entre `js/data.js` (la referencia), `js/i18n.js`, `index.html`, el CV (`tools/cv/cv.html`) y los README de `extras-github/`. Si sale algún ✗, corrígelo antes de publicar.
-4. Si cambias algo del CV: edita **`tools/cv/cv.html`** y ejecuta `node tools/cv/generar-cv.mjs` (necesita `npm i -D playwright`). Sale un PDF de una página, con texto seleccionable y enlaces activos. **No pongas el teléfono**: el PDF es público.
+4. Si cambias algo del CV: edita **`tools/cv/cv.html`** y ejecuta `node tools/cv/generar-cv.mjs` (necesita `npm i -D playwright`). Sale un PDF de una página, con texto seleccionable y enlaces activos. El PDF es público y lleva tu teléfono a propósito (las empresas suelen llamar).
 5. Si cambias la imagen para compartir: edita `tools/og.html` y ejecuta `python3 tools/capturas.py` (necesita `pip install playwright && playwright install chromium`).
 
 ### Modo publicación y modo borrador

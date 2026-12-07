@@ -25,7 +25,7 @@
   /* ---------- Archivos que subes tú (pon true cuando existan) ---------- */
   const CV = {
     url: 'assets/cv/CV_Miguel_Martinez_Costa.pdf',
-    ready: true             // versión web del CV: SIN teléfono
+    ready: true             // CV público (lleva teléfono: las empresas suelen llamar)
   };
   const PHOTO = {
     url: 'assets/img/foto.webp',
