@@ -1,0 +1,7 @@
+Capturas o GIF de cada proyecto (16:9, recomendado 1600×900, formato .webp):
+  vigia-precios.webp
+  proyectada.webp
+  fruit-catcher.webp
+  football-manager.webp
+Por cada imagen que subas, en js/data.js pon  img: true  en ese proyecto.
+(Para un GIF animado, conviértelo a .webp animado: pesa mucho menos.)

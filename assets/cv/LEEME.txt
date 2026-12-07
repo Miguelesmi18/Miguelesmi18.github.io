@@ -1,0 +1,5 @@
+Aquí va tu CV en PDF con este nombre exacto:
+  CV_Miguel_Martinez_Costa.pdf
+¡Versión SIN número de teléfono! (la web es pública)
+Después, en js/data.js pon:  CV.ready = true
+y ejecuta:  node tools/generar-resumen.mjs

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>CV · Miguel Martínez Costa</title>
+<!-- Fuente del CV. Para regenerar el PDF: node tools/cv/generar-cv.mjs
+     NO pongas aquí el teléfono: este PDF se publica en la web. -->
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --navy: #1B3A66; --acc: #24507F; --side: #EBF1F7; --line: #C9D4E0; --txt: #1B1F27; --mut: #4A5361; }
+html, body { width: 210mm; height: 297mm; }
+body { font-family: 'Inter', sans-serif; color: var(--txt); font-size: 9.4pt; line-height: 1.34;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: var(--acc); text-decoration: none; }
+header { padding: 8mm 13mm 3.4mm; border-bottom: 3px solid var(--navy); }
+h1 { font: 700 25pt/1.1 'Inter Display', 'Inter', sans-serif; letter-spacing: -.01em; color: #0F1B2D; }
+.sub { font-weight: 600; color: var(--acc); font-size: 11.2pt; margin-top: 1.4mm; }
+.cols { display: grid; grid-template-columns: 70mm 1fr; height: calc(297mm - 28.6mm); }
+aside { background: var(--side); padding: 5mm 6mm 4mm 8mm; }
+main { padding: 5mm 12mm 4mm 8mm; }
+h2 { font-size: 9pt; font-weight: 700; letter-spacing: .14em; color: var(--acc); text-transform: uppercase; margin: 3.6mm 0 1.5mm; }
+section:first-child h2 { margin-top: 0; }
+aside p { margin-bottom: .6mm; }
+.contact p { line-height: 1.55; }
+h3 { font-size: 9pt; font-weight: 600; margin: 2mm 0 .9mm; }
+.tags { display: flex; flex-wrap: wrap; gap: 1.1mm; }
+.tags span { border: .6pt solid var(--line); background: #fff; border-radius: 1.3mm; padding: .3mm 1.4mm; font-size: 8.6pt; }
+main p { margin-bottom: .8mm; }
+.lead { font-size: 9.9pt; line-height: 1.42; }
+.item { margin-bottom: 2mm; }
+.t { font-weight: 600; font-size: 10pt; }
+.m { color: var(--mut); font-size: 9pt; }
+ul { padding-left: 4.6mm; margin-top: .8mm; }
+li { margin-bottom: .45mm; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+.row a { font-weight: 600; font-size: 9pt; white-space: nowrap; }
+.card { border: .6pt solid var(--line); background: #F6F9FC; border-radius: 2mm; padding: 2.6mm 4mm 2mm; margin-bottom: 2.6mm; }
+b { font-weight: 600; }
+</style></head>
+<body>
+<header>
+  <h1>Miguel Martínez Costa</h1>
+  <p class="sub">Estudiante de 2.º de DAM · Desarrollador junior (Java · C# · Python)</p>
+</header>
+<div class="cols">
+<aside>
+  <section class="contact">
+    <h2>Contacto</h2>
+    <p>08014 Barcelona</p>
+    <p style="margin-top:3mm"><a href="mailto:costamarmi18@gmail.com">costamarmi18@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/miguel-martinez-costa-6265662ba">LinkedIn: miguel-martinez-costa</a></p>
+    <p><a href="https://github.com/Miguelesmi18">github.com/Miguelesmi18</a></p>
+    <p><a href="https://miguelesmi18.github.io/">Portafolio: miguelesmi18.github.io</a></p>
+  </section>
+  <section>
+    <h2>Competencias técnicas</h2>
+    <h3>Lenguajes</h3>
+    <div class="tags"><span>Java</span><span>C#</span><span>Python</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Kotlin (básico)</span></div>
+    <h3>Inteligencia artificial</h3>
+    <div class="tags"><span>Hermes Agent</span><span>Gemini API</span><span>Tareas programadas</span></div>
+    <h3>Bases de datos</h3>
+    <div class="tags"><span>MySQL</span><span>SQL Server</span><span>SQLite</span><span>PostgreSQL</span></div>
+    <h3>Frameworks y APIs</h3>
+    <div class="tags"><span>.NET</span><span>Windows Forms</span><span>ASP.NET Core</span><span>APIs REST</span><span>JSON</span><span>JWT</span><span>Java Swing</span><span>Android</span></div>
+    <h3>Herramientas</h3>
+    <div class="tags"><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>pytest</span><span>IntelliJ IDEA</span><span>VS Code</span><span>Figma</span></div>
+    <h3>Sistemas</h3>
+    <div class="tags"><span>Windows</span><span>Ubuntu Server</span><span>SSH</span><span>ERP Odoo</span><span>Redes</span></div>
+    <h3>Metodologías</h3>
+    <div class="tags"><span>Scrum</span><span>Airtable</span><span>Notion</span><span>Jira</span></div>
+  </section>
+  <section>
+    <h2>Idiomas</h2>
+    <p><b>Catalán</b> · nativo</p>
+    <p><b>Español</b> · nativo</p>
+    <p><b>Inglés</b> · B1</p>
+  </section>
+  <section>
+    <h2>Otros datos</h2>
+    <p><b>Disponibilidad:</b> inmediata, lunes a viernes por la mañana (hasta 4&nbsp;h/día).</p>
+    <p><b>Carnet B:</b> teórico aprobado.</p>
+  </section>
+</aside>
+<main>
+  <section>
+    <h2>Perfil</h2>
+    <p class="lead">Estudiante de 2.º de DAM. Programo en Java, C# y Python, y he desplegado un <b>agente de IA (Hermes)</b> en mi propio servidor Linux. Tengo seis meses de prácticas en soporte IT y busco prácticas de desarrollo en horario de mañana.</p>
+  </section>
+  <section>
+    <h2>Formación</h2>
+    <div class="item"><p class="t">CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)</p><p class="m">Centre d'Estudis Politècnics, Barcelona · 2025 – actualidad (2.º curso)</p></div>
+    <div class="item"><p class="t">CFGM Sistemas Microinformáticos y Redes (SMIX)</p><p class="m">STUCOM Centre d'Estudis Pelai, Barcelona · 2023 – 2025</p></div>
+  </section>
+  <section>
+    <h2>Experiencia</h2>
+    <p class="t">Técnico de soporte IT (prácticas)</p>
+    <p class="m">Escuela Superior de Economía de Barcelona · sept. 2024 – feb. 2025</p>
+    <ul><li>Resolución de incidencias de hardware y software con sistema de tickets.</li><li>Instalación y configuración de equipos, y control del inventario.</li></ul>
+  </section>
+  <section>
+    <h2>Proyectos</h2>
+    <div class="card">
+      <div class="row"><p class="t">Vigía de precios con agente de IA</p><a href="https://github.com/Miguelesmi18/vigia-precios">GitHub</a></div>
+      <p class="m">Proyecto personal · Python · Hermes Agent · Gemini · SQLite · Linux</p>
+      <ul>
+        <li>Agente <b>Hermes Agent</b> (Nous Research) con Gemini, al que hablo por Telegram, con una <i>skill</i> propia para consultar mis precios.</li>
+        <li>Hermes ejecuta mi código Python con tareas programadas: avisos de ofertas, detector de ofertas falsas y resumen semanal con gráfico.</li>
+        <li>Datos de APIs REST (IsThereAnyDeal, GG.deals, SerpApi) guardados en SQLite.</li>
+        <li>Servidor 24 h con Ubuntu Server (SSH con claves y firewall). 72&nbsp;tests con pytest y GitHub Actions.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <p><span class="t">PROYECTADA</span> <span class="m">· proyecto intermodular de DAM (en curso, equipo de 3)</span></p>
+      <p class="m">C# · ASP.NET Core · SQL Server · Android · Kotlin</p>
+      <ul>
+        <li>Gestión de proyectos con API REST, app de escritorio en Windows Forms y app Android, sobre SQL Server.</li>
+        <li>Todo el equipo trabaja en todas las partes: API, apps, modelo relacional, wireframes en Figma y cifrado RSA.</li>
+        <li>Scrum con sprints en Airtable y repositorio común en GitHub.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="t">Fruit Catcher</span> <span class="m">· Java Swing · MySQL · JDBC</span></p><a href="https://github.com/Miguelesmi18/Fruit-Catcher-Java-Swing-MySQL-">GitHub</a></div>
+      <p>Juego de escritorio con puntos, vidas y puntuaciones guardadas en MySQL.</p>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="t">Football Manager</span> <span class="m">· Java · HTML · CSS · JavaScript</span></p><span><a href="https://github.com/Miguelesmi18/FootballManager-DAM1-APP">App</a> <span class="m">·</span> <a href="https://github.com/Miguelesmi18/Web-Football-Manager">Web</a></span></div>
+      <p>Gestor de liga en pareja, con login por roles. Versión web generada a partir de JSON.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Habilidades sociales</h2>
+    <ul>
+      <li><b>Trabajo en equipo:</b> proyectos en Scrum, con sprints y tareas repartidas.</li>
+      <li><b>Atención al usuario:</b> seis meses resolviendo incidencias en soporte IT.</li>
+      <li><b>Autonomía:</b> monté por mi cuenta un servidor Linux y un bot con IA.</li>
+      <li><b>Responsabilidad:</b> soy puntual y cumplo los plazos de entrega.</li>
+    </ul>
+  </section>
+</main>
+</div>
+</body></html>

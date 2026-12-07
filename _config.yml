@@ -1,0 +1,10 @@
+# Configuración de GitHub Pages.
+# Estas carpetas están en el repositorio pero NO se publican en la web:
+#   extras-github/  → README para tu perfil y tus otros repositorios
+#   tools/          → scripts de mantenimiento
+#   docs/           → capturas para el README
+exclude:
+  - extras-github
+  - tools
+  - docs
+  - README.md

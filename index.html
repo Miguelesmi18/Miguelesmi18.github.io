@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel Martínez Costa — Desarrollador junior</title>
+  <meta name="description" content="Portafolio de Miguel Martínez Costa, estudiante de 2.º de DAM en Barcelona. Desarrollador junior (Java · C# · Python). Busco prácticas de desarrollo en horario de mañana.">
+  <meta name="theme-color" content="#06122B">
+  <link rel="canonical" href="https://miguelesmi18.github.io/">
+  <!-- Versión por idioma: puedes mandar ?lang=es o ?lang=en a cada empresa -->
+  <link rel="alternate" hreflang="es" href="https://miguelesmi18.github.io/?lang=es">
+  <link rel="alternate" hreflang="en" href="https://miguelesmi18.github.io/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://miguelesmi18.github.io/">
+
+  <!-- Iconos -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Vista previa al compartir (LinkedIn, WhatsApp, X…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://miguelesmi18.github.io/">
+  <meta property="og:title" content="Miguel Martínez Costa — Desarrollador junior">
+  <meta property="og:description" content="Java · C# · Python. Busco prácticas de desarrollo en horario de mañana, con incorporación inmediata.">
+  <meta property="og:image" content="https://miguelesmi18.github.io/assets/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Miguel Martínez Costa — Desarrollador junior. Java · C# · Python.">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Miguel Martínez Costa — Desarrollador junior">
+  <meta name="twitter:description" content="Java · C# · Python. Busco prácticas de desarrollo en horario de mañana.">
+  <meta name="twitter:image" content="https://miguelesmi18.github.io/assets/img/og.jpg">
+
+  <link rel="preload" href="assets/fonts/zen-kaku-gothic-new-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Antes de pintar: marca que hay JS y decide si se muestra la intro
+       (1.ª visita de la sesión, sin "reducir movimiento" y sin #enlace directo).
+       La clase es "has-intro" (no "intro") para no chocar con el selector .intro -->
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add('js');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem('introVista') === '1'; } catch (e) {}
+      if (!reduce && !seen && !location.hash) html.classList.add('has-intro');
+      setTimeout(function () { html.classList.add('ready'); html.classList.remove('has-intro'); }, 3000);
+    })();
+  </script>
+</head>
+<body data-view="home">
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- ================= PANTALLA DE ENTRADA ================= -->
+  <div id="intro" class="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <p class="sys intro__line" data-i18n="boot1">SYS.BOOT ▸ MMC</p>
+      <p class="intro__name"><span>MIGUEL</span><span>MARTÍNEZ COSTA</span></p>
+      <div class="intro__bar"><i></i></div>
+      <p class="sys intro__line intro__line--2" data-i18n="boot2">CARGANDO PERFIL… OK</p>
+    </div>
+    <button class="intro__skip sys" type="button" data-i18n="introSkip">Saltar ▸ Esc</button>
+  </div>
+
+  <!-- ================= FONDO: tinta/agua, luna y reloj ================= -->
+  <div class="bg" aria-hidden="true">
+    <!-- Cada cinta es su propio <svg> para que el navegador la mueva en la GPU
+         (solo transform): 60 fps sin repintar -->
+    <div class="ink">
+      <svg class="ink__l ink__l1" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123A8C"/><stop offset="1" stop-color="#0A1E4A"/></linearGradient></defs>
+        <path fill="url(#g1)" d="M-200 640 C 120 520 260 700 520 600 S 900 380 1180 470 S 1600 420 1800 300 L 1800 1100 L -200 1100 Z"/>
+      </svg>
+      <svg class="ink__l ink__l2" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1F6BFF" stop-opacity="0"/><stop offset=".35" stop-color="#1F6BFF" stop-opacity=".8"/><stop offset="1" stop-color="#2F8CFF" stop-opacity=".5"/></linearGradient></defs>
+        <path fill="url(#g2)" d="M-120 760 C 160 690 300 820 560 730 C 760 660 860 560 1060 600 C 1260 640 1380 560 1720 520 L 1720 590 C 1420 640 1300 720 1080 700 C 880 680 780 790 580 840 C 340 900 180 800 -120 860 Z"/>
+      </svg>
+      <svg class="ink__l ink__l3" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="g3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5FE3FF" stop-opacity="0"/><stop offset=".5" stop-color="#5FE3FF" stop-opacity=".3"/><stop offset="1" stop-color="#A6F1FF" stop-opacity=".1"/></linearGradient></defs>
+        <path fill="url(#g3)" transform="translate(-130 0)" d="M760 -60 C 820 120 700 220 760 360 C 820 500 980 520 1000 700 C 1010 800 960 900 990 1060 L 1060 1060 C 1030 900 1090 800 1070 690 C 1040 520 900 470 850 350 C 800 220 900 120 840 -60 Z"/>
+      </svg>
+      <svg class="ink__l ink__l4" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+        <path fill="#1F6BFF" fill-opacity=".2" d="M1080 -40 C 1180 140 1100 260 1200 420 C 1290 560 1480 560 1700 700 L 1700 -40 Z"/>
+      </svg>
+      <svg class="ink__l ink__l5" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+        <path fill="#5FE3FF" fill-opacity=".12" d="M-80 120 C 140 200 260 120 420 190 C 560 250 600 360 760 380 L 760 400 C 590 400 540 300 400 240 C 250 180 120 260 -80 200 Z"/>
+      </svg>
+    </div>
+    <div class="bg__moon"></div>
+    <svg class="bg__clock" viewBox="-100 -100 200 200">
+      <circle r="96" class="c-ring"/>
+      <circle r="88" class="c-ring c-ring--thin"/>
+      <g id="ticks"></g>
+      <line id="hHand" class="c-hand c-hand--h" x1="0" y1="8" x2="0" y2="-46"/>
+      <line id="mHand" class="c-hand" x1="0" y1="10" x2="0" y2="-70"/>
+      <line id="sHand" class="c-hand c-hand--s" x1="0" y1="14" x2="0" y2="-82"/>
+      <circle r="2.4" class="c-dot"/>
+    </svg>
+    <canvas id="water"></canvas>
+    <div class="bg__beams"></div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================================================
+         PORTADA
+         =================================================== -->
+    <section id="home" class="view home" aria-labelledby="nombre">
+      <!-- Columna izquierda: identidad + botones -->
+      <div class="home__left">
+      <header class="id reveal" style="--d:0ms">
+        <p class="sys id__kicker"><span>00</span> / <span data-i18n="kicker">PORTADA</span></p>
+        <h1 id="nombre" class="id__name" tabindex="-1">
+          <span class="id__first">Miguel</span>
+          <span class="id__last">Martínez Costa</span>
+        </h1>
+        <p class="id__role">
+          <span class="id__tag" data-i18n="role">Desarrollador junior</span>
+          <span class="id__stack">Java · C# · Python</span>
+        </p>
+        <p class="id__pitch" data-i18n="pitch">Estudiante de 2.º de DAM en Barcelona. Construyo cosas que funcionan 24/7: mi propio servidor Linux con un agente de IA que vigila precios, con tests y CI. Programo en Java, C# y Python.</p>
+      </header>
+
+      <!-- Botones: van justo después del nombre en el HTML para que el orden del
+           tabulador sea nombre → botones → menú → estado → idioma -->
+      <div class="quick reveal" style="--d:360ms">
+        <!-- CV: solo aparece cuando CV.ready = true en js/data.js (en borrador se ve "CV (pronto)") -->
+        <a class="qbtn qbtn--main" data-cv aria-disabled="true">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg><span data-cv-label data-i18n="cv">CV en PDF</span></a>
+        <a class="qbtn" href="https://github.com/Miguelesmi18" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-github"/></svg>GitHub</a>
+        <a class="qbtn" href="https://www.linkedin.com/in/miguel-martinez-costa-6265662ba" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <!-- Versión rápida para reclutadores -->
+        <a class="quick__summary" href="#resumen" data-nav data-i18n="sumLink">Ver resumen en una página →</a>
+      </div>
+
+      <!-- Acceso directo al proyecto destacado (se rellena desde js/data.js) -->
+      <a class="feat reveal" style="--d:420ms" id="feat" href="#proyectos" data-nav hidden></a>
+      </div>
+
+      <!-- Columna derecha: tarjeta de estado + menú -->
+      <div class="home__right">
+      <aside class="status reveal" style="--d:300ms" aria-labelledby="estado-t">
+        <h2 id="estado-t" class="status__title"><span class="status__led" aria-hidden="true"></span><span data-i18n="available">Disponible</span></h2>
+        <dl>
+          <div class="stat" style="--i:0"><dt class="label" data-i18n="s1k">Busco</dt><dd data-i18n="s1v">Prácticas de desarrollo</dd></div>
+          <div class="stat" style="--i:1"><dt class="label" data-i18n="s2k">Horario</dt><dd data-i18n="s2v">Mañanas · hasta 4 h/día · L–V</dd></div>
+          <div class="stat" style="--i:2"><dt class="label" data-i18n="s3k">Incorporación</dt><dd data-i18n="s3v">Inmediata</dd></div>
+          <div class="stat" style="--i:3"><dt class="label">Stack</dt><dd>Java · C# · Python</dd></div>
+          <div class="stat" style="--i:4"><dt class="label" data-i18n="s5k">Idiomas</dt><dd data-i18n="s5v">CA · ES nativos · EN B1</dd></div>
+        </dl>
+      </aside>
+
+      <nav class="menu" aria-label="Secciones" data-i18n-aria="navLabel">
+        <ul class="menu__list">
+          <li class="reveal" style="--d:200ms"><a class="menu__item" href="#proyectos" data-nav><span class="menu__label" data-i18n="m1">Proyectos</span></a></li>
+          <li class="reveal" style="--d:260ms"><a class="menu__item" href="#sobre-mi" data-nav><span class="menu__label" data-i18n="m2">Sobre mí</span></a></li>
+          <li class="reveal" style="--d:320ms"><a class="menu__item" href="#habilidades" data-nav><span class="menu__label" data-i18n="m3">Habilidades</span></a></li>
+          <li class="reveal" style="--d:380ms"><a class="menu__item" href="#experiencia" data-nav><span class="menu__label" data-i18n="m4">Experiencia</span></a></li>
+          <li class="reveal" style="--d:440ms"><a class="menu__item" href="#contacto" data-nav><span class="menu__label" data-i18n="m5">Contacto</span></a></li>
+        </ul>
+      </nav>
+      </div>
+
+
+
+
+
+
+    </section>
+
+    <!-- ===================================================
+         SECCIONES "lista + detalle"
+         Vacías a propósito: las construye createDeck() en js/main.js
+         con los datos de js/data.js
+         =================================================== -->
+    <section id="proyectos"   class="view deck" data-deck="proyectos"   hidden></section>
+    <section id="sobre-mi"    class="view deck" data-deck="sobre-mi"    hidden></section>
+    <section id="habilidades" class="view deck" data-deck="habilidades" hidden></section>
+    <section id="experiencia" class="view deck deck--timeline" data-deck="experiencia" hidden></section>
+    <section id="contacto"    class="view deck" data-deck="contacto"    hidden></section>
+  </main>
+
+  <!-- RESUMEN:INICIO — generado por tools/generar-resumen.mjs (MODO: publicacion). No lo edites a mano. -->
+  <section class="summary" id="resumen" role="main" aria-label="Resumen / Summary">
+    <!-- Barra solo visible con JavaScript en la ruta #resumen (ni sin JS ni al imprimir) -->
+    <div class="summary__bar">
+      <a class="back" href="#" data-nav><span data-i18n="backMenu">Volver al menú</span> <kbd class="sys">Esc</kbd></a>
+      <button type="button" class="btn btn--main" data-print><span data-i18n="print">Imprimir / PDF</span></button>
+    </div>
+    <div class="summary__lang" lang="es">
+      <header>
+        <h1 class="summary__title" tabindex="-1">Miguel Martínez Costa</h1>
+        <p class="summary__role"><strong>Desarrollador junior (Java · C# · Python)</strong> · Barcelona</p>
+        <p class="summary__seek">Busco prácticas de desarrollo en horario de mañana (hasta 4 h/día, de lunes a viernes) con incorporación inmediata.</p>
+      </header>
+      
+      <h2>Quién soy y qué busco</h2>
+      <p>Soy Miguel, estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en el Centre d&#39;Estudis Politècnics de Barcelona. Antes cursé el CFGM de Sistemas Microinformáticos y Redes (SMIX) en STUCOM, y tengo seis meses de experiencia en soporte IT.</p>
+      <p>Me gusta montar cosas que funcionen de verdad: tengo mi propio servidor Linux, encendido 24 horas, con un agente de IA que vigila precios y me avisa por Telegram.</p>
+      <p>Busco prácticas de desarrollo en horario de mañana (hasta 4 h al día, de lunes a viernes), con incorporación inmediata.</p>
+      <p class="s-meta">Idiomas: Catalán (Nativo), Español (Nativo), Inglés (B1) · Carnet B: Teórico aprobado · Ubicación: Barcelona</p>
+      <h2>Proyectos</h2>
+      <article>
+        <h3>Vigía de precios con IA</h3>
+        <p class="s-meta">Tipo: Personal · Estado: En marcha 24 h · Equipo: Individual · Año: 2026</p>
+        <p>Un agente de IA que vigila los precios de lo que sigo y me avisa por Telegram de las ofertas reales, descartando las falsas.</p>
+        <ul><li>Configuré Hermes Agent (Nous Research) con Gemini para hablar con él por Telegram, con una skill propia que consulta mis precios.</li><li>Programé en Python las tareas que Hermes ejecuta 4 veces al día y cada lunes: avisos de ofertas nuevas (sin repetir), detector de ofertas falsas y resumen semanal con gráfica.</li><li>Conecté APIs REST oficiales (IsThereAnyDeal, GG.deals y SerpApi), sin scraping, y guardo el historial de precios en SQLite.</li><li>Monté el servidor 24 h en un portátil reciclado con Ubuntu Server (SSH con claves y firewall) y lo cubrí con 72 tests de pytest en GitHub Actions.</li></ul>
+        <p><strong>Reto técnico:</strong> Distinguir una rebaja real de una falsa. El detector compara cada precio con el historial guardado en SQLite y aplica tres comprobaciones: la regla europea de los 30 días (Omnibus), si el precio se infló justo antes de la «rebaja» y el mínimo histórico. Además, las tareas automáticas se ejecutan sin pasar por la IA, así que el modelo solo se usa cuando le hago una pregunta.</p>
+        <p class="s-meta"><strong>Tecnologías:</strong> Python, Hermes Agent, Gemini API, SQLite, matplotlib, Ubuntu Server, pytest, GitHub Actions</p>
+        <p class="s-meta">Código: <a href="https://github.com/Miguelesmi18/vigia-precios">github.com/Miguelesmi18/vigia-precios</a></p>
+      </article>
+      <article>
+        <h3>PROYECTADA</h3>
+        <p class="s-meta">Tipo: Intermodular DAM · Estado: En curso · Equipo: 3 personas · Año: 2026</p>
+        <p>Proyecto intermodular de DAM: gestión de proyectos con una API REST, una app de escritorio y una app Android que comparten la misma base de datos.</p>
+        <ul><li>Mi parte: participo en todas las partes y me encargo de la app de escritorio en Windows Forms (proyectos, tablero, cronograma, estadísticas y usuarios) y de su cliente HTTP para la API.</li><li>API REST en ASP.NET Core (.NET 10) con autenticación JWT y dos roles: administrador y técnico.</li><li>Modelo relacional de 9 tablas y 2 vistas, migrado de MySQL a SQL Server.</li><li>App Android en Kotlin, wireframes en Figma y Scrum con sprints en Airtable y repositorio común en GitHub.</li><li>API probada con 72 peticiones y 31 casos de error.</li></ul>
+        <p><strong>Reto técnico:</strong> Compartir una sola base de datos entre los tres sin pisarnos. Cada uno tenía su propio SQL Server, así que la cadena de conexión pasó a appsettings.json para cambiarla sin tocar el código ni crear conflictos en Git. Después migramos el modelo de MySQL a SQL Server y lo llevamos al servidor del centro, con un script que solo crea y borra nuestras 9 tablas y 2 vistas.</p>
+        <p class="s-meta"><strong>Tecnologías:</strong> C#, ASP.NET Core, Windows Forms, Kotlin, Android, SQL Server, JWT, Figma, Scrum</p>
+        <p class="s-meta">Repositorio privado del equipo · código disponible bajo petición</p>
+      </article>
+      <article>
+        <h3>Fruit Catcher</h3>
+        <p class="s-meta">Estado: Terminado · Equipo: Individual · Año: 2026</p>
+        <p>Juego de escritorio en Java: recoge la fruta que cae, esquiva las rocas y guarda las mejores puntuaciones en una base de datos.</p>
+        <ul><li>Juego en Java Swing con temporizador, puntos (manzana +10, piña +50) y vidas que se pierden con las rocas.</li><li>Puntuaciones guardadas en MySQL mediante JDBC, con una clase propia para la base de datos.</li><li>Empaquetado como .jar ejecutable.</li></ul>
+        
+        <p class="s-meta"><strong>Tecnologías:</strong> Java, Swing, MySQL, JDBC</p>
+        <p class="s-meta">Código: <a href="https://github.com/Miguelesmi18/Fruit-Catcher-Java-Swing-MySQL-">github.com/Miguelesmi18/Fruit-Catcher-Java-Swing-MySQL-</a></p>
+      </article>
+      <article>
+        <h3>Football Manager</h3>
+        <p class="s-meta">Tipo: Académico · Estado: Terminado · Equipo: 2 personas · Año: 2025–26</p>
+        <p>Gestor de una liga de fútbol femenino de 1.º de DAM: app en Java con login por roles y una web que muestra plantillas, resultados y clasificación a partir de JSON.</p>
+        <ul><li>Mi parte: participé en todo el proyecto; en la app Java programé las clases Persona, Jugador y Entrenador.</li><li>App de consola en Java con login por roles (administrador y gestor de equipos): altas, consultas, simulación de liga y datos guardados en ficheros.</li><li>Web en HTML, CSS y JavaScript que genera la plantilla, los resultados y la clasificación a partir de JSON.</li></ul>
+        
+        <p class="s-meta"><strong>Tecnologías:</strong> Java, HTML, CSS, JavaScript, JSON, Figma</p>
+        <p class="s-meta">Código de la app: <a href="https://github.com/Miguelesmi18/FootballManager-DAM1-APP">github.com/Miguelesmi18/FootballManager-DAM1-APP</a> · Código de la web: <a href="https://github.com/Miguelesmi18/Web-Football-Manager">github.com/Miguelesmi18/Web-Football-Manager</a></p>
+      </article>
+      <h2>Habilidades</h2>
+      <dl>
+        <dt>Lenguajes</dt><dd>Java, C#, Python, JavaScript, HTML5, CSS3, Kotlin (básico)</dd>
+        <dt>Inteligencia artificial</dt><dd>Hermes Agent, Gemini API, Tareas programadas</dd>
+        <dt>Bases de datos</dt><dd>MySQL, SQL Server, SQLite, PostgreSQL</dd>
+        <dt>Frameworks y APIs</dt><dd>.NET Windows Forms, ASP.NET Core, APIs REST, JSON, Java Swing, Android</dd>
+        <dt>Herramientas</dt><dd>Git, GitHub, GitHub Actions, pytest, IntelliJ IDEA, VS Code, Figma</dd>
+        <dt>Sistemas</dt><dd>Windows, Ubuntu Server, SSH, ERP Odoo, Redes</dd>
+        <dt>Metodologías y gestión</dt><dd>Scrum, Airtable, Notion, Jira</dd>
+        <dt>Habilidades sociales</dt><dd>Trabajo en equipo, Atención al usuario, Autonomía, Responsabilidad</dd>
+      </dl>
+      <h2>Experiencia y formación</h2>
+      <article>
+        <h3>CFGS Desarrollo de Aplicaciones Multiplataforma</h3>
+        <p class="s-meta">Centre d&#39;Estudis Politècnics · Barcelona · 2025 – hoy · Formación</p>
+        <ul><li>2.º curso.</li><li>Primer curso: Programación, Bases de datos, Sistemas informáticos y Lenguajes de marcas.</li><li>Segundo curso: Acceso a datos, Desarrollo de interfaces, Programación multimedia y dispositivos móviles, Programación de servicios y procesos, Sistemas de gestión empresarial y el proyecto intermodular (PROYECTADA).</li></ul>
+        <p class="s-meta">Proyecto intermodular: PROYECTADA</p>
+      </article>
+      <article>
+        <h3>Técnico de soporte IT (prácticas)</h3>
+        <p class="s-meta">Escuela Superior de Economía de Barcelona · sept 2024 – feb 2025 · Trabajo</p>
+        <ul><li>Resolución de incidencias de hardware y software con sistema de tickets.</li><li>Instalación y configuración de equipos.</li><li>Control del inventario.</li></ul>
+        
+      </article>
+      <article>
+        <h3>CFGM Sistemas Microinformáticos y Redes</h3>
+        <p class="s-meta">STUCOM Centre d&#39;Estudis Pelai · Barcelona · 2023 – 2025 · Formación</p>
+        <ul><li>Montaje y mantenimiento de equipos, y sistemas operativos monopuesto y en red.</li><li>Redes locales, servicios de red y seguridad informática.</li><li>Aplicaciones ofimáticas y aplicaciones web.</li></ul>
+        
+      </article>
+      <h2>Contacto</h2>
+      <ul>
+        <li>Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#115;&#116;&#97;&#109;&#97;&#114;&#109;&#105;&#49;&#56;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#99;&#111;&#115;&#116;&#97;&#109;&#97;&#114;&#109;&#105;&#49;&#56;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/miguel-martinez-costa-6265662ba">linkedin.com/in/miguel-martinez-costa-6265662ba</a></li>
+        <li>GitHub: <a href="https://github.com/Miguelesmi18">github.com/Miguelesmi18</a></li>
+        <li><a href="assets/cv/CV_Miguel_Martinez_Costa.pdf">CV en PDF</a></li>
+        <li>Barcelona</li>
+      </ul>
+    </div>
+    <div class="summary__lang" lang="en">
+      <header>
+        <h1 class="summary__title" tabindex="-1">Miguel Martínez Costa</h1>
+        <p class="summary__role"><strong>Junior developer (Java · C# · Python)</strong> · Barcelona, Spain</p>
+        <p class="summary__seek">Looking for a software development internship in the mornings (up to 4 h/day, Monday to Friday), available immediately.</p>
+      </header>
+      
+      <h2>About me</h2>
+      <p>I&#39;m Miguel, a second-year Multiplatform App Development (DAM) student at Centre d&#39;Estudis Politècnics in Barcelona. Before that I completed the IT Systems and Networks vocational course (SMIX) at STUCOM, and I have six months of IT support experience.</p>
+      <p>I like building things that actually work: I run my own Linux server, on 24/7, with an AI agent that watches prices and alerts me on Telegram.</p>
+      <p>I&#39;m looking for a software development internship in the mornings (up to 4 h a day, Monday to Friday), available immediately.</p>
+      <p class="s-meta">Languages: Catalan (Native), Spanish (Native), English (B1) · Driving licence (B): Theory test passed · Location: Barcelona</p>
+      <h2>Projects</h2>
+      <article>
+        <h3>AI price watcher</h3>
+        <p class="s-meta">Type: Personal · Status: Running 24/7 · Team: Solo · Year: 2026</p>
+        <p>An AI agent that watches the prices of what I follow and pings me on Telegram about real deals, filtering out fake ones.</p>
+        <ul><li>Set up Hermes Agent (Nous Research) with Gemini so I can talk to it on Telegram, with a custom skill that queries my prices.</li><li>Wrote the Python tasks Hermes runs 4 times a day and every Monday: alerts for new deals (no repeats), a fake-deal detector and a weekly summary with a chart.</li><li>Connected official REST APIs (IsThereAnyDeal, GG.deals and SerpApi), no scraping, and store the price history in SQLite.</li><li>Run the 24/7 server on a recycled laptop with Ubuntu Server (key-based SSH and firewall), covered by 72 pytest tests on GitHub Actions.</li></ul>
+        <p><strong>Technical challenge:</strong> Telling a real discount from a fake one. The detector compares each price with the history stored in SQLite and runs three checks: the EU 30-day rule (Omnibus), whether the price was inflated just before the &quot;discount&quot;, and the all-time low. Scheduled tasks also run without going through the AI, so the model is only used when I ask it something.</p>
+        <p class="s-meta"><strong>Tech stack:</strong> Python, Hermes Agent, Gemini API, SQLite, matplotlib, Ubuntu Server, pytest, GitHub Actions</p>
+        <p class="s-meta">Code: <a href="https://github.com/Miguelesmi18/vigia-precios">github.com/Miguelesmi18/vigia-precios</a></p>
+      </article>
+      <article>
+        <h3>PROYECTADA</h3>
+        <p class="s-meta">Type: DAM capstone · Status: In progress · Team: 3 people · Year: 2026</p>
+        <p>DAM capstone project: project management with a REST API, a desktop app and an Android app sharing the same database.</p>
+        <ul><li>My part: I work on every part and own the Windows Forms desktop app (projects, board, timeline, statistics and users) and its HTTP client for the API.</li><li>REST API in ASP.NET Core (.NET 10) with JWT authentication and two roles: admin and technician.</li><li>Relational model with 9 tables and 2 views, migrated from MySQL to SQL Server.</li><li>Android app in Kotlin, Figma wireframes, Scrum sprints in Airtable and a shared GitHub repository.</li><li>API tested with 72 requests and 31 error cases.</li></ul>
+        <p><strong>Technical challenge:</strong> Sharing one database among the three of us without stepping on each other. Each of us had our own SQL Server, so the connection string moved to appsettings.json to change it without touching code or causing Git conflicts. Then we migrated the model from MySQL to SQL Server and moved it to the school server, with a script that only creates and drops our 9 tables and 2 views.</p>
+        <p class="s-meta"><strong>Tech stack:</strong> C#, ASP.NET Core, Windows Forms, Kotlin, Android, SQL Server, JWT, Figma, Scrum</p>
+        <p class="s-meta">Private team repository · code available on request</p>
+      </article>
+      <article>
+        <h3>Fruit Catcher</h3>
+        <p class="s-meta">Status: Finished · Team: Solo · Year: 2026</p>
+        <p>Java desktop game: catch the falling fruit, dodge the rocks and save the best scores to a database.</p>
+        <ul><li>Java Swing game with a timer, points (apple +10, pineapple +50) and lives lost to rocks.</li><li>Scores saved to MySQL through JDBC, with a dedicated database class.</li><li>Packaged as an executable .jar.</li></ul>
+        
+        <p class="s-meta"><strong>Tech stack:</strong> Java, Swing, MySQL, JDBC</p>
+        <p class="s-meta">Code: <a href="https://github.com/Miguelesmi18/Fruit-Catcher-Java-Swing-MySQL-">github.com/Miguelesmi18/Fruit-Catcher-Java-Swing-MySQL-</a></p>
+      </article>
+      <article>
+        <h3>Football Manager</h3>
+        <p class="s-meta">Type: Academic · Status: Finished · Team: 2 people · Year: 2025–26</p>
+        <p>Women&#39;s football league manager from first-year DAM: a Java app with role-based login and a website that shows squads, results and standings from JSON.</p>
+        <ul><li>My part: I worked on the whole project; in the Java app I wrote the Person, Player and Coach classes.</li><li>Java console app with role-based login (admin and team manager): sign-ups, queries, league simulation and data saved to files.</li><li>Website in HTML, CSS and JavaScript that builds the squads, results and standings from JSON.</li></ul>
+        
+        <p class="s-meta"><strong>Tech stack:</strong> Java, HTML, CSS, JavaScript, JSON, Figma</p>
+        <p class="s-meta">App code: <a href="https://github.com/Miguelesmi18/FootballManager-DAM1-APP">github.com/Miguelesmi18/FootballManager-DAM1-APP</a> · Web code: <a href="https://github.com/Miguelesmi18/Web-Football-Manager">github.com/Miguelesmi18/Web-Football-Manager</a></p>
+      </article>
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt><dd>Java, C#, Python, JavaScript, HTML5, CSS3, Kotlin (basic)</dd>
+        <dt>Artificial intelligence</dt><dd>Hermes Agent, Gemini API, Scheduled tasks</dd>
+        <dt>Databases</dt><dd>MySQL, SQL Server, SQLite, PostgreSQL</dd>
+        <dt>Frameworks &amp; APIs</dt><dd>.NET Windows Forms, ASP.NET Core, REST APIs, JSON, Java Swing, Android</dd>
+        <dt>Tools</dt><dd>Git, GitHub, GitHub Actions, pytest, IntelliJ IDEA, VS Code, Figma</dd>
+        <dt>Systems</dt><dd>Windows, Ubuntu Server, SSH, ERP Odoo, Networking</dd>
+        <dt>Methodologies &amp; management</dt><dd>Scrum, Airtable, Notion, Jira</dd>
+        <dt>Soft skills</dt><dd>Teamwork, User support, Autonomy, Reliability</dd>
+      </dl>
+      <h2>Experience and education</h2>
+      <article>
+        <h3>Higher VET in Multiplatform App Development (DAM)</h3>
+        <p class="s-meta">Centre d&#39;Estudis Politècnics · Barcelona · 2025 – now · Education</p>
+        <ul><li>Second year.</li><li>First year: Programming, Databases, Computer systems and Markup languages.</li><li>Second year: Data access, Interface development, Multimedia and mobile programming, Services and processes programming, Business management systems and the capstone project (PROYECTADA).</li></ul>
+        <p class="s-meta">Capstone project: PROYECTADA</p>
+      </article>
+      <article>
+        <h3>IT support technician (internship)</h3>
+        <p class="s-meta">Escuela Superior de Economía de Barcelona · sep 2024 – feb 2025 · Work</p>
+        <ul><li>Solved hardware and software incidents through a ticketing system.</li><li>Installed and configured computers.</li><li>Kept the inventory up to date.</li></ul>
+        
+      </article>
+      <article>
+        <h3>Intermediate VET in IT Systems and Networks (SMIX)</h3>
+        <p class="s-meta">STUCOM Centre d&#39;Estudis Pelai · Barcelona · 2023 – 2025 · Education</p>
+        <ul><li>Computer assembly and maintenance, and single-user and network operating systems.</li><li>Local networks, network services and IT security.</li><li>Office applications and web applications.</li></ul>
+        
+      </article>
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#115;&#116;&#97;&#109;&#97;&#114;&#109;&#105;&#49;&#56;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#99;&#111;&#115;&#116;&#97;&#109;&#97;&#114;&#109;&#105;&#49;&#56;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/miguel-martinez-costa-6265662ba">linkedin.com/in/miguel-martinez-costa-6265662ba</a></li>
+        <li>GitHub: <a href="https://github.com/Miguelesmi18">github.com/Miguelesmi18</a></li>
+        <li><a href="assets/cv/CV_Miguel_Martinez_Costa.pdf">CV (PDF)</a></li>
+        <li>Barcelona, Spain</li>
+      </ul>
+    </div>
+  </section>
+  <!-- RESUMEN:FIN -->
+
+  <!-- ================= PIE: idioma, hora y ayudas de teclado ================= -->
+  <footer class="foot">
+    <div class="foot__left">
+      <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="langGroup">
+        <button type="button" class="lang__btn sys" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="lang__btn sys" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <p class="sys foot__clock">Barcelona · <time id="clock">--:--</time></p>
+    </div>
+    <ul class="keys sys" aria-hidden="true">
+      <li><kbd>↑↓</kbd><span data-i18n="kNav">Navegar</span></li>
+      <li><kbd>Enter</kbd><span data-i18n="kSel">Seleccionar</span></li>
+      <li><kbd>Esc</kbd><span data-i18n="kBack">Volver</span></li>
+    </ul>
+  </footer>
+
+  <!-- Lightbox para ampliar capturas (dialog nativo: foco atrapado y Esc) -->
+  <dialog id="lightbox" class="lightbox" aria-label="Captura ampliada">
+    <img alt="">
+    <button type="button" class="lightbox__close"><span aria-hidden="true">✕</span> <span data-i18n="close">Cerrar</span> <kbd class="sys">Esc</kbd></button>
+  </dialog>
+
+  <!-- Cortina de transición (paneles diagonales) -->
+  <div class="wipe" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- Iconos SVG propios (trazos simples, sin logos del juego) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 2.8 5.8 3.1 5.8 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5zM2 12.5l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM7 7h.01M7 17h.01"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><path d="M3 5h6v5H3zM15 14h6v5h-6zM9 7.5h3a3 3 0 0 1 3 3v3.5"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><path d="M5 8h14v11H5zM12 4v4M9 13h.01M15 13h.01M9 16h6"/></symbol>
+    <symbol id="i-kanban" viewBox="0 0 24 24"><path d="M3 4h5v16H3zM10 4h5v10h-5zM17 4h4v7h-4z"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 1 7.9L17 14H7l-2 1.9A4 4 0 0 1 6 8zM8.5 10v3M7 11.5h3M15 11h.01M17 13h.01"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8l3.5 2.5-1.3 4h-4.4l-1.3-4zM12 3v5M20.5 9.5l-5 1M18 19l-3.8-4.5M6 19l3.8-4.5M3.5 9.5l5 1"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2 20a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 13.5a6 6 0 0 1 4 6.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></symbol>
+    <symbol id="i-work" viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3M3 12h18"/></symbol>
+    <symbol id="i-study" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
+  </svg>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

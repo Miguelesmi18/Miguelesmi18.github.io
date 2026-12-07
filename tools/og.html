@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- Plantilla de la imagen para compartir (1200×630).
+     Para regenerarla: ábrela en el navegador a 1200×630 y haz captura,
+     o usa: python3 tools/capturas.py (ver README). -->
+<html lang="es"><head><meta charset="utf-8"><title>og</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#06122B;color:#F4F8FF;font-family:Inter,sans-serif}
+  .bg{position:absolute;inset:0;background:radial-gradient(90% 90% at 75% 0%,#0A1E4A,#06122B 65%)}
+  svg.ink{position:absolute;inset:0;width:100%;height:100%}
+  .moon{position:absolute;right:170px;top:90px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#fff,#DCE8FF 45%,#9FB8E8);opacity:.55;box-shadow:inset -12px 5px 20px rgba(6,18,43,.45),0 0 80px 20px rgba(95,227,255,.15)}
+  .clock{position:absolute;right:-120px;top:-60px;width:760px;height:760px;opacity:.12;fill:none;stroke:#5FE3FF}
+  .txt{position:absolute;left:80px;top:96px;width:1040px}
+  .k{font-family:Silkscreen,monospace;font-size:20px;letter-spacing:.06em;color:#B4C4E2;margin:0 0 26px}.k b{color:#5FE3FF;font-weight:400}
+  .first{font-family:Michroma,sans-serif;font-size:30px;letter-spacing:.42em;color:#5FE3FF;margin:0 0 10px}
+  .last{font-family:Michroma,sans-serif;font-size:66px;line-height:1.05;margin:0}
+  .role{display:flex;align-items:center;gap:20px;margin-top:34px}
+  .tag{display:inline-block;padding:8px 26px 8px 20px;background:#1F6BFF;transform:skewX(-12deg);font:900 26px "Zen Kaku Gothic New",sans-serif;text-transform:uppercase}
+  .stack{font:600 28px Inter,sans-serif;color:#5FE3FF}
+  .busco{margin-top:30px;font-size:25px;color:#DCE6F7;text-shadow:0 2px 12px #06122B}
+  .url{position:absolute;left:80px;bottom:44px;font-family:Silkscreen,monospace;font-size:20px;color:#5FE3FF;letter-spacing:.06em}
+  .stripe{position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#1F6BFF,#5FE3FF)}
+</style></head><body>
+<div class="bg"></div>
+<svg class="ink" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <path fill="#0F2A66" d="M-200 700 C 120 580 260 760 520 660 S 900 440 1180 530 S 1600 480 1800 360 L 1800 1100 L -200 1100 Z"/>
+  <path fill="#1F6BFF" fill-opacity=".7" d="M-120 820 C 160 750 300 880 560 790 C 760 720 860 620 1060 660 C 1260 700 1380 620 1720 580 L 1720 650 C 1420 700 1300 780 1080 760 C 880 740 780 850 580 900 C 340 960 180 860 -120 920 Z"/>
+  <path fill="#5FE3FF" fill-opacity=".14" d="M1150 -60 C 1210 120 1090 220 1150 360 C 1210 500 1370 520 1390 700 C 1400 800 1350 900 1380 1060 L 1450 1060 C 1420 900 1480 800 1460 690 C 1430 520 1290 470 1240 350 C 1190 220 1290 120 1230 -60 Z"/>
+</svg>
+<svg class="clock" viewBox="-100 -100 200 200"><circle r="96" stroke-width=".6"/><circle r="88" stroke-width=".25" stroke-dasharray="1 2.2"/><line x1="0" y1="8" x2="0" y2="-46" stroke-width="2.4" transform="rotate(300)"/><line x1="0" y1="10" x2="0" y2="-70" stroke-width="1.4" transform="rotate(120)"/></svg>
+<div class="moon"></div>
+<div class="txt">
+  <p class="k"><b>00</b> / PORTAFOLIO</p>
+  <p class="first">MIGUEL</p>
+  <p class="last">MARTÍNEZ COSTA</p>
+  <div class="role"><span class="tag">Desarrollador junior</span><span class="stack">Java · C# · Python</span></div>
+  <p class="busco">Busco prácticas de desarrollo · mañanas · incorporación inmediata</p>
+</div>
+<p class="url">MIGUELESMI18.GITHUB.IO</p>
+<div class="stripe"></div>
+</body></html>

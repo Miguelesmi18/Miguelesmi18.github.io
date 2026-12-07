@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada — Miguel Martínez Costa</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#06122B">
+  <!-- Rutas absolutas (/…): GitHub Pages sirve esta página en cualquier URL que no exista -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <style>
+    /* 404 con la misma estética: reloj sin hora, agua y luna */
+    *{box-sizing:border-box}
+    html,body{margin:0;min-height:100svh;background:radial-gradient(110% 80% at 70% 0%,#0A1E4A,#06122B 65%);color:#F4F8FF;font:16px/1.6 Inter,system-ui,sans-serif}
+    main{min-height:100svh;display:grid;align-content:center;padding:40px max(6vw,20px);position:relative;overflow:hidden}
+    .clock{position:absolute;right:-18vw;top:50%;width:min(100vh,900px);height:min(100vh,900px);transform:translateY(-50%);opacity:.1;fill:none;stroke:#5FE3FF;pointer-events:none}
+    .moon{position:absolute;right:22vw;top:14vh;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#fff,#DCE8FF 45%,#9FB8E8);opacity:.4;box-shadow:inset -10px 4px 18px rgba(6,18,43,.45)}
+    .sys{font-family:"BM Space",Silkscreen,monospace;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#B4C4E2;margin:0}
+    .sys b{color:#5FE3FF;font-weight:400}
+    .time{margin:10px 0 0;font:italic 900 clamp(96px,22vw,240px)/.9 "Barlow Condensed",sans-serif;color:#5FE3FF}
+    h1{margin:14px 0 6px;font:900 clamp(26px,4vw,44px)/1.1 "Zen Kaku Gothic New",sans-serif;text-transform:uppercase;transform:skewX(-12deg);transform-origin:left}
+    p.t{max-width:46ch;color:#B4C4E2;margin:0 0 28px}
+    a{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;background:#1858E0;color:#F4F8FF;text-decoration:none;font-weight:600;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);justify-self:start}
+    a:hover{background:#1F6BFF}
+    a:focus-visible{outline:2px solid #5FE3FF;outline-offset:3px}
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="clock" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="96" stroke-width=".6"/><circle r="88" stroke-width=".25" stroke-dasharray="1 2.2"/></svg>
+    <div class="moon" aria-hidden="true"></div>
+    <p class="sys"><b>404</b> / <span id="k">ERROR DE NAVEGACIÓN</span></p>
+    <p class="time" aria-hidden="true">--:--</p>
+    <h1 id="h">Esta hora no existe</h1>
+    <p class="t" id="t">La página que buscas no está en este portafolio. Puede que el enlace esté mal escrito o que la sección haya cambiado.</p>
+    <a href="/" id="a">← Volver al inicio</a>
+  </main>
+  <script>
+    // Inglés si el navegador está en inglés o si se eligió en la web
+    var l; try { l = localStorage.getItem('lang'); } catch (e) {}
+    if ((l || navigator.language || '').toLowerCase().indexOf('en') === 0) {
+      document.documentElement.lang = 'en';
+      document.title = 'Page not found — Miguel Martínez Costa';
+      document.getElementById('k').textContent = 'NAVIGATION ERROR';
+      document.getElementById('h').textContent = 'This hour does not exist';
+      document.getElementById('t').textContent = 'The page you are looking for is not in this portfolio. The link may be mistyped or the section may have moved.';
+      document.getElementById('a').textContent = '← Back to home';
+    }
+  </script>
+</body>
+</html>

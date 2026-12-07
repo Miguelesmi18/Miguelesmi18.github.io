@@ -1,0 +1,94 @@
+/* =====================================================================
+   FUENTES
+   Todas se sirven desde /assets/fonts (sin depender de Google Fonts).
+   Cada familia "propia" tiene una de respaldo libre (OFL) por si el
+   archivo no existe o tarda: font-display: swap muestra el texto ya.
+
+   ┌───────────────┬──────────────────────────┬──────────────────────────┐
+   │ Uso           │ Fuente deseada           │ Respaldo incluido (OFL)  │
+   ├───────────────┼──────────────────────────┼──────────────────────────┤
+   │ "Sistema"     │ BM Space (BitmapMania)   │ Silkscreen               │
+   │ Nombre/titul. │ Faktos (Cory Maylett)    │ Michroma                 │
+   │ Menús         │ (FOT-Rodin, de pago)     │ Zen Kaku Gothic New 700/900 │
+   │ Rótulos       │ (FF Real Head, de pago)  │ Barlow Condensed 800/900 It.│
+   │ Lectura       │ Inter                    │ —                        │
+   └───────────────┴──────────────────────────┴──────────────────────────┘
+
+   BM Space y Faktos NO van incluidas (licencia): sus @font-face están
+   comentadas más abajo con instrucciones para activarlas.
+   ===================================================================== */
+
+/* ---- BM Space y Faktos: DESACTIVADAS hasta que subas los archivos ----
+   Mientras estén comentadas, el navegador usa Silkscreen y Michroma
+   (incluidas) y no hace ninguna petición que falle.
+
+   Para activarlas:
+   1. Descarga las fuentes y COMPRUEBA SU LICENCIA (ver README.md):
+        - BM Space (BitmapMania): dafont.com/bm-space.font
+        - Faktos (Cory Maylett): shareware de 1994; pide permiso al autor
+   2. Conviértelas a .woff2 (p. ej. con https://transfonter.org) y guárdalas como:
+        assets/fonts/bm-space.woff2
+        assets/fonts/faktos.woff2
+   3. Quita los comentarios de los dos bloques de abajo.
+   4. Comprueba que Faktos tiene la letra "Í" (MARTÍNEZ); si no, déjala sin activar.
+
+@font-face {
+  font-family: "BM Space";
+  src: url("../assets/fonts/bm-space.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Faktos";
+  src: url("../assets/fonts/faktos.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+*/
+
+/* ---- Respaldos y fuentes libres ---- */
+@font-face {
+  font-family: "Silkscreen";
+  src: url("../assets/fonts/silkscreen-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: "Michroma";
+  src: url("../assets/fonts/michroma-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("../assets/fonts/zen-kaku-gothic-new-latin-700-normal.woff2") format("woff2");
+  font-weight: 700; font-display: swap;
+}
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("../assets/fonts/zen-kaku-gothic-new-latin-900-normal.woff2") format("woff2");
+  font-weight: 900; font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/fonts/barlow-condensed-latin-800-italic.woff2") format("woff2");
+  font-weight: 800; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/fonts/barlow-condensed-latin-900-italic.woff2") format("woff2");
+  font-weight: 900; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin-500-normal.woff2") format("woff2");
+  font-weight: 500; font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600; font-display: swap;
+}
