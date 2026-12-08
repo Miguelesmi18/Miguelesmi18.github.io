@@ -214,17 +214,22 @@
   const ABOUT = [
     { id: 'perfil', icon: 'i-user', c: '#5FE3FF', name: { es: 'Perfil', en: 'Profile' },
       sub: { es: 'Quién soy', en: 'Who I am' },
+      // **texto** = palabra clave resaltada en la tarjeta (en el resumen se muestra como texto normal)
       text: {
         es: [
-          'Soy Miguel, estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en el Centre d\'Estudis Politècnics de Barcelona. Antes cursé el CFGM de Sistemas Microinformáticos y Redes (SMIX) en STUCOM, y tengo seis meses de experiencia en soporte IT.',
-          'Me gusta montar cosas que funcionen de verdad: tengo mi propio servidor Linux, encendido 24 horas, con un agente de IA que vigila precios y me avisa por Telegram.',
-          'Busco prácticas de desarrollo en horario de mañana (hasta 4 h al día, de lunes a viernes), con incorporación inmediata.'
+          'Soy Miguel, estudiante de **2.º de DAM** en el Centre d\'Estudis Politècnics de Barcelona. Antes cursé **SMIX** en STUCOM y tengo **seis meses de experiencia en soporte IT**.',
+          'Programo en **Java, C# y Python**, y trabajo con **SQL Server, MySQL y APIs REST**. En equipo uso **Git, GitHub y Scrum**.',
+          'Me gusta montar cosas que funcionen de verdad: tengo mi propio **servidor Linux encendido 24 horas** con un **agente de IA** que vigila precios y me avisa por Telegram.'
         ],
         en: [
-          'I\'m Miguel, a second-year Multiplatform App Development (DAM) student at Centre d\'Estudis Politècnics in Barcelona. Before that I completed the IT Systems and Networks vocational course (SMIX) at STUCOM, and I have six months of IT support experience.',
-          'I like building things that actually work: I run my own Linux server, on 24/7, with an AI agent that watches prices and alerts me on Telegram.',
-          'I\'m looking for a software development internship in the mornings (up to 4 h a day, Monday to Friday), available immediately.'
+          'I\'m Miguel, a **second-year DAM student** (Multiplatform App Development) at Centre d\'Estudis Politècnics in Barcelona. Before that I completed **SMIX** at STUCOM, and I have **six months of IT support experience**.',
+          'I code in **Java, C# and Python**, and work with **SQL Server, MySQL and REST APIs**. In teams I use **Git, GitHub and Scrum**.',
+          'I like building things that actually work: I run my own **Linux server, on 24/7**, with an **AI agent** that watches prices and alerts me on Telegram.'
         ]
+      },
+      cta: {
+        es: 'Busco **prácticas de desarrollo en horario de mañana** (hasta 4 h al día, de lunes a viernes), con incorporación inmediata.',
+        en: 'I\'m looking for a **software development internship in the mornings** (up to 4 h a day, Monday to Friday), available immediately.'
       } },
     { id: 'habilidades-sociales', icon: 'i-team', c: '#2F7DE1', name: { es: 'Habilidades sociales', en: 'Soft skills' },
       sub: { es: '4 puntos fuertes', en: '4 strengths' },

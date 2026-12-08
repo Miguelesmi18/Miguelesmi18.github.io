@@ -60,7 +60,7 @@ function build(lang) {
   // 1) Quién soy y qué busco
   const who = `
       <h2>${T.who}</h2>
-      ${L(about.text).map(x => `<p>${esc(x)}</p>`).join('\n      ')}
+      ${[...L(about.text), ...(about.cta ? [L(about.cta)] : [])].map(x => `<p>${esc(x.replace(/\*\*/g, ''))}</p>`).join('\n      ')}
       <p class="s-meta">${T.langs}: ${langs.langs.map(l => `${esc(L(l.name))} (${esc(L(l.level))})`).join(', ')} · ${langs.extra.map(x => `${esc(L(x.k))}: ${esc(L(x.v))}`).join(' · ')}</p>`;
 
   // 2) Proyectos (con lo que hice)

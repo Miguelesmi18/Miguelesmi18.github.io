@@ -453,13 +453,30 @@
     key: 'sobre-mi', num: '02', titleKey: 'm2', items: P.ABOUT,
     card: a => `<span class="card__name">${esc(L(a.name))}</span><span class="card__sub">${esc(L(a.sub))}</span>`,
     detail: a => {
-      if (a.text) return `
-        <div class="about">
-          <figure class="photo">${P.PHOTO.ready
-            ? `<img src="${esc(P.PHOTO.url)}" alt="${t('photoAlt')}" width="600" height="600" loading="lazy" decoding="async">`
-            : `<span class="photo__mono" aria-hidden="true">MMC</span>`}</figure>
-          ${L(a.text).map(x => `<p>${esc(x)}</p>`).join('')}
+      if (a.text) {
+        // **texto** → palabra clave resaltada (se escapa primero: nunca entra HTML de los datos)
+        const hl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<mark class="hl">$1</mark>');
+        const gh = P.LINKS.find(l => l.id === 'github'), li = P.LINKS.find(l => l.id === 'linkedin');
+        const social = [gh && [gh.url, 'i-github', 'GitHub'], li && [li.url, 'i-linkedin', 'LinkedIn'], ['mailto:' + P.EMAIL, 'i-mail', 'Email']].filter(Boolean);
+        return `
+        <div class="paper">
+          <figure class="polaroid">
+            <span class="polaroid__tape" aria-hidden="true"></span>
+            <span class="polaroid__pic">${P.PHOTO.ready
+              ? `<img src="${esc(P.PHOTO.url)}" alt="${t('photoAlt')}" width="600" height="600" loading="lazy" decoding="async">`
+              : `<span class="photo__mono" aria-hidden="true">MMC</span>`}</span>
+            <figcaption class="polaroid__cap label">Miguel · Barcelona</figcaption>
+            <span class="polaroid__social">${social.map(([u, i, n]) =>
+              `<a class="sq" href="${esc(u)}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''} aria-label="${n}">${icon(i)}</a>`).join('')}</span>
+          </figure>
+          ${L(a.text).map(x => `<p>${hl(x)}</p>`).join('')}
+          ${a.cta ? `<p class="paper__cta">${hl(L(a.cta))}</p>` : ''}
+          <div class="paper__actions">
+            ${social.slice(0, 2).map(([u, i, n]) => `<a class="pbtn" href="${esc(u)}" target="_blank" rel="noopener">${icon(i)}<span>${n}</span> ↗</a>`).join('')}
+            ${P.CV.ready ? `<a class="pbtn pbtn--cv" href="${esc(P.CV.url)}" target="_blank" rel="noopener">${icon('i-file')}<span>${t('cvDownload')}</span></a>` : ''}
+          </div>
         </div>`;
+      }
       if (a.soft) return `<ul class="soft">${a.soft.map(s => `
         <li class="soft__card"><h3 class="soft__name">${esc(L(s.name))}</h3><p>${esc(L(s.text))}</p></li>`).join('')}</ul>`;
       return `

@@ -55,7 +55,7 @@ window.I18N = {
     usedIn: 'Usado en', noProject: 'Usado fuera de estos proyectos',
     skillsNote: 'Pulsa un proyecto para ver dónde usé cada tecnología.',
     /* Sobre mí */
-    photoAlt: 'Foto de Miguel Martínez Costa',
+    photoAlt: 'Foto de Miguel Martínez Costa', cvDownload: 'Descargar mi CV (PDF)',
     /* Experiencia */
     work: 'Trabajo', study: 'Formación', seeProject: 'Proyecto intermodular',
   },
@@ -103,7 +103,7 @@ window.I18N = {
     techCount: n => n + (n === 1 ? ' technology' : ' technologies'),
     usedIn: 'Used in', noProject: 'Used outside these projects',
     skillsNote: 'Select a project to see where I used each technology.',
-    photoAlt: 'Photo of Miguel Martínez Costa',
+    photoAlt: 'Photo of Miguel Martínez Costa', cvDownload: 'Download my CV (PDF)',
     work: 'Work', study: 'Education', seeProject: 'Capstone project',
   }
 };

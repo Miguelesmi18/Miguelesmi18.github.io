@@ -568,6 +568,64 @@ html.kbd .keys, .keys:hover { opacity: 1; }                     /* …hasta que 
 .arch.is-drawn .arch__head, .arch.is-drawn .arch__node { opacity: 1; }
 
 /* 11. OTRAS SECCIONES -------------------------------------------------- */
+/* Sobre mí: el perfil es una hoja de papel (tarjeta blanca) con foto tipo polaroid */
+.paper {
+  position: relative; margin: 6px 8px 14px 4px; padding: 22px 24px 20px;
+  background: var(--ink); color: #142142; transform: rotate(-.6deg);
+  box-shadow: 8px 8px 0 var(--blue);
+}
+.paper::after { /* esquina «doblada» */
+  content: ""; position: absolute; right: 0; bottom: 0; width: 22px; height: 22px;
+  background: linear-gradient(135deg, #C9D6EE 50%, var(--navy-900) 50%);
+}
+.paper p { margin: 0 0 14px; color: #1B2A4A; font-size: 15.5px; line-height: 1.65; }
+.paper p:first-of-type { color: #0B1530; font-size: 16.5px; }
+.hl {
+  background: var(--navy-900); color: var(--ink); font-weight: 600; padding: 1px 6px;
+  box-shadow: 3px 3px 0 var(--blue); -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.polaroid {
+  position: relative; float: right; width: clamp(130px, 36%, 190px); margin: 0 0 14px 22px;
+  padding: 8px 8px 10px; background: #fff; transform: rotate(2.2deg);
+  box-shadow: 0 8px 18px rgba(6, 18, 43, .35);
+}
+.polaroid__tape {
+  position: absolute; top: -10px; left: 50%; width: 72px; height: 18px;
+  background: var(--cyan); opacity: .85; transform: translateX(-50%) rotate(-4deg);
+}
+.polaroid__pic {
+  display: grid; place-items: center; aspect-ratio: 1; overflow: hidden;
+  background: linear-gradient(135deg, var(--blue), var(--navy-600) 60%, var(--navy-900));
+}
+.polaroid__pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.polaroid__cap { display: block; margin-top: 8px; text-align: center; color: #0B1530; font-size: 11px; letter-spacing: .14em; }
+.polaroid__social { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
+.sq {
+  display: grid; place-items: center; width: 32px; height: 32px;
+  background: var(--navy-900); color: var(--ink); box-shadow: 2px 2px 0 var(--blue);
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.sq svg, .pbtn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sq:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--blue); }
+.paper__cta {
+  clear: both; padding: 14px 16px; background: var(--navy-900); box-shadow: 5px 5px 0 var(--blue);
+  color: var(--cyan) !important; font-weight: 600;
+}
+.paper__cta .hl { background: none; box-shadow: none; padding: 0; color: var(--ink); }
+.paper__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.pbtn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px;
+  background: var(--navy-900); color: var(--ink); text-decoration: none;
+  font: 700 12.5px/1 var(--f-text); letter-spacing: .08em; text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--blue); transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.pbtn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--blue); }
+.pbtn--cv { background: var(--blue-ui); box-shadow: 3px 3px 0 var(--navy-900); }
+.pbtn--cv:hover { box-shadow: 5px 5px 0 var(--navy-900); }
+@media (max-width: 480px) {
+  .paper { padding: 18px 16px; transform: none; margin-right: 6px; }
+  .polaroid { float: none; width: 62%; margin: 6px auto 18px; }
+}
 /* Sobre mí */
 .about p { margin: 0 0 12px; color: var(--ink-2); }
 .about p:first-of-type { color: var(--ink); font-size: 17px; }
