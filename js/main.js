@@ -409,6 +409,7 @@
     key: 'proyectos', num: '01', titleKey: 'm1', items: P.PROJECTS,
     card: p => `
       ${p.featured ? `<span class="card__flag label">${t('featured')}</span>` : ''}
+      ${p.demo ? `<span class="card__flag card__flag--live label">${t('live')}</span>` : ''}
       <span class="card__name">${esc(L(p.name))}</span>
       ${(() => { const sub = [p.type, p.team].filter(show).map(v => todo(L(v))).join(' · ');
                  return sub ? `<span class="card__sub">${sub}</span>` : ''; })()}
@@ -422,8 +423,9 @@
         ${p.featured ? `<p class="tag-featured label">◆ ${t('featured')}</p>` : ''}
         <p class="ficha__problem">${todo(L(p.problem))}</p>
         ${stats ? `<dl class="ficha__stats">${stats}</dl>` : ''}
-        <div class="actions">${repoButtons(p)}
-          ${p.demo ? `<a class="btn" href="${esc(p.demo)}" target="_blank" rel="noopener"><span>${t('demo')}</span> →</a>` : ''}
+        <div class="actions">
+          ${p.demo ? `<a class="btn btn--main btn--live" href="${esc(p.demo)}" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span><span>${t('demo')}</span> ↗</a>` : ''}
+          ${p.demo ? repoButtons(p).replace(/btn btn--main/g, 'btn') : repoButtons(p)}
         </div>
         ${did.length ? `<h3 class="ficha__h label">${t('didTitle')}</h3>
         <ul class="did">${did.map(x => `<li>${todo(x)}</li>`).join('')}</ul>` : ''}
